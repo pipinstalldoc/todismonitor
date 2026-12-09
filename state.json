@@ -1,8 +1,4 @@
 {
-  "https://www.todis.it/prenotabile/pokemon-30th-figure-box/": {
-    "title": "POKEMON 30TH FIGURE BOX",
-    "price": "€ 39.90"
-  },
   "https://www.todis.it/prenotabile/pokemon-set-allenatore-buio-pesto-m5/": {
     "title": "POKEMON SET ALLENATORE BUIO PESTO M5",
     "price": "€ 54.99"
@@ -15,13 +11,13 @@
     "title": "TV 55″SAMSUNG MINI LED-UE55M70HAUXXH",
     "price": "€ 349.90"
   },
-  "https://www.todis.it/prenotabile/climatizzatore-12000btu/": {
-    "title": "CLIMATIZZATORE 12000BTU",
-    "price": "€ 239.90"
-  },
   "https://www.todis.it/prenotabile/congelatore-100-lt-akai/": {
     "title": "CONGELATORE 100 LT AKAI",
     "price": "€ 99.90"
+  },
+  "https://www.todis.it/prenotabile/climatizzatore-18000btu/": {
+    "title": "Climatizzatore 18000BTU",
+    "price": "€ 399.90"
   },
   "https://www.todis.it/prenotabile/deumidificatore-2o-lt-zdp20/": {
     "title": "Deumidificatore 20 LT",
@@ -30,10 +26,6 @@
   "https://www.todis.it/prenotabile/trolley-ciak-roncato-dusk/": {
     "title": "Trolley Ciak Roncato Dusk",
     "price": "€ 39.90"
-  },
-  "https://www.todis.it/prenotabile/tablet-aura-wi-fi-inno-hit/": {
-    "title": "TABLET AURA WI FI INNO-HIT",
-    "price": "€ 89.90"
   },
   "https://www.todis.it/prenotabile/tavolo-pieghevole-bianco/": {
     "title": "TAVOLO PIEGHEVOLE BIANCO",
